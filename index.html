@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>📚 MGCC知识库</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <!-- 顶部标题 -->
+        <header class="header">
+            <h1>📚 MGCC知识库</h1>
+            <p class="subtitle">策划方法论 | 竞品分析 | 参考案例 | KFS打法</p>
+            <div class="stats">
+                <span class="stat-item">📄 371份文件</span>
+                <span class="stat-item">📦 12个品类</span>
+                <span class="stat-item">📋 10种方案类型</span>
+            </div>
+        </header>
+
+        <!-- 搜索框 -->
+        <div class="search-box">
+            <input type="text" id="searchInput" placeholder="🔍 搜索知识库...">
+        </div>
+
+        <!-- 快速导航 -->
+        <nav class="quick-nav">
+            <h2>🎯 快速导航</h2>
+            <div class="nav-tabs">
+                <button class="nav-tab active" data-tab="category">按品类</button>
+                <button class="nav-tab" data-tab="type">按类型</button>
+                <button class="nav-tab" data-tab="method">方法论</button>
+            </div>
+        </nav>
+
+        <!-- 按品类 -->
+        <section class="content-section" id="category">
+            <h2>📦 按产品品类</h2>
+            <div class="card-grid">
+                <div class="card" data-keywords="护肤品 修丽可 理肤泉 资生堂 碧欧泉 面霜 精华 防晒">
+                    <div class="card-icon">🧴</div>
+                    <h3>护肤品</h3>
+                    <p class="card-count">~180份</p>
+                    <p class="card-brands">修丽可、理肤泉、资生堂、碧欧泉</p>
+                    <span class="status pending">待提炼</span>
+                </div>
+                <div class="card" data-keywords="护发 卡诗 LP 薇姿 清扬 康如 洗发水 精华 发膜">
+                    <div class="card-icon">💇</div>
+                    <h3>护发品</h3>
+                    <p class="card-count">~60份</p>
+                    <p class="card-brands">卡诗、LP、薇姿、清扬、康如</p>
+                    <span class="status pending">待提炼</span>
+                </div>
+                <div class="card" data-keywords="彩妆 巴欧 阿玛尼 美宝莲 NARS 粉底液 睫毛膏 唇釉">
+                    <div class="card-icon">💄</div>
+                    <h3>彩妆</h3>
+                    <p class="card-count">~20份</p>
+                    <p class="card-brands">巴欧、阿玛尼、美宝莲、NARS</p>
+                    <span class="status pending">待提炼</span>
+                </div>
+                <div class="card" data-keywords="身体护理 碧欧泉 大白瓶 身体乳">
+                    <div class="card-icon">🧴</div>
+                    <h3>身体护理</h3>
+                    <p class="card-count">~15份</p>
+                    <p class="card-brands">碧欧泉大白瓶</p>
+                    <span class="status pending">待提炼</span>
+                </div>
+                <div class="card" data-keywords="香水 阿玛尼 皇家沉香 丹砂 玉龙茶香">
+                    <div class="card-icon">👃</div>
+                    <h3>香水</h3>
+                    <p class="card-count">~15份</p>
+                    <p class="card-brands">阿玛尼</p>
+                    <span class="status pending">待提炼</span>
+                </div>
+                <div class="card" data-keywords="食品饮料 a2 奶粉">
+                    <div class="card-icon">🍼</div>
+                    <h3>食品饮料</h3>
+                    <p class="card-count">~10份</p>
+                    <p class="card-brands">a2奶粉</p>
+                    <span class="status pending">待提炼</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- 按类型 -->
+        <section class="content-section" id="type" style="display:none;">
+            <h2>📋 按方案类型</h2>
+            <div class="card-grid">
+                <div class="card" data-keywords="social plan 日常种草">
+                    <div class="card-icon">📋</div>
+                    <h3>Social Plan</h3>
+                    <p class="card-count">~150份</p>
+                    <p class="card-desc">日常种草方案</p>
+                </div>
+                <div class="card" data-keywords="新品上市 launch">
+                    <div class="card-icon">🆕</div>
+                    <h3>新品上市Plan</h3>
+                    <p class="card-count">~30份</p>
+                    <p class="card-desc">新品上市传播方案</p>
+                </div>
+                <div class="card" data-keywords="竞品 study 分析">
+                    <div class="card-icon">📊</div>
+                    <h3>竞品Study</h3>
+                    <p class="card-count">~40份</p>
+                    <p class="card-desc">竞品分析研究</p>
+                </div>
+                <div class="card" data-keywords="pitch 比稿 提案">
+                    <div class="card-icon">🎯</div>
+                    <h3>Pitch/比稿</h3>
+                    <p class="card-count">~25份</p>
+                    <p class="card-desc">客户比稿提案</p>
+                </div>
+                <div class="card" data-keywords="review 复盘">
+                    <div class="card-icon">📈</div>
+                    <h3>Review/复盘</h3>
+                    <p class="card-count">~20份</p>
+                    <p class="card-desc">项目效果复盘</p>
+                </div>
+                <div class="card" data-keywords="brief">
+                    <div class="card-icon">📝</div>
+                    <h3>Brief</h3>
+                    <p class="card-count">~25份</p>
+                    <p class="card-desc">社媒传播Brief</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 方法论 -->
+        <section class="content-section" id="method" style="display:none;">
+            <h2>📖 方法论库</h2>
+
+            <div class="method-card">
+                <h3>📋 Social Plan框架</h3>
+                <div class="method-content">
+                    <p><strong>标准页面结构（15-25页）</strong></p>
+                    <div class="framework">
+                        <div class="framework-item">P1 封面</div>
+                        <div class="framework-item">P2 Brief Recap</div>
+                        <div class="framework-item highlight">PART 1 洞察 (40%)</div>
+                        <div class="framework-item highlight">PART 2 策略 (30%)</div>
+                        <div class="framework-item highlight">PART 3 执行 (30%)</div>
+                    </div>
+                    <p class="mt-16"><strong>PART 1 — 洞察层（40%篇幅）</strong></p>
+                    <ul>
+                        <li>P4-6 大盘趋势（市场/搜索/需求）</li>
+                        <li>P7-9 消费者洞察（画像/路径/痛点）</li>
+                        <li>P10-13 竞品分析（3-5个竞品拆解）</li>
+                    </ul>
+                    <p><strong>PART 2 — 策略层（30%篇幅）</strong></p>
+                    <ul>
+                        <li>P14-15 核心洞察 Insight</li>
+                        <li>P16-18 产品定位与卖点转译</li>
+                        <li>P19-22 内容策略（5-8个Angle）</li>
+                    </ul>
+                    <p><strong>PART 3 — 执行层（30%篇幅）</strong></p>
+                    <ul>
+                        <li>P23-25 达人策略</li>
+                        <li>P26-27 传播节奏</li>
+                        <li>P28 预算分配</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="method-card">
+                <h3>📊 竞品分析方法论</h3>
+                <div class="method-content">
+                    <p><strong>6大竞品分析类型</strong></p>
+                    <table class="method-table">
+                        <tr><th>类型</th><th>目的</th><th>页数</th></tr>
+                        <tr><td>① 投放策略Study</td><td>竞品怎么投的？投了多少？效果如何？</td><td>10-33页</td></tr>
+                        <tr><td>② KOC/KOL玩法Study</td><td>竞品达人怎么玩？什么内容有效？</td><td>8-21页</td></tr>
+                        <tr><td>③ 爆文Study</td><td>竞品爆文怎么做的？公式是什么？</td><td>5-13页</td></tr>
+                        <tr><td>④ 舆情Listening</td><td>竞品口碑如何？负面在哪？</td><td>12-59页</td></tr>
+                        <tr><td>⑤ 品类大盘Study</td><td>品类整体怎么样？机会在哪？</td><td>19-35页</td></tr>
+                        <tr><td>⑥ 竞品人群Study</td><td>竞品人群是谁？和我们有何不同？</td><td>7-43页</td></tr>
+                    </table>
+                    <p class="mt-16"><strong>6大分析维度</strong></p>
+                    <ul>
+                        <li><strong>维度A：投放数据</strong> — 金额/篇数/CPE/节奏/平台占比</li>
+                        <li><strong>维度B：达人矩阵</strong> — T1-T5层级/粉丝量级/作用</li>
+                        <li><strong>维度C：内容角度</strong> — 标题hook/封面风格/内容结构/达人类型</li>
+                        <li><strong>维度D：平台策略</strong> — 红书vs抖音投放占比/内容差异化</li>
+                        <li><strong>维度E：人群策略</strong> — TA画像/人群资产/搜索上下游词</li>
+                        <li><strong>维度F：人设定位</strong> — 品牌人设/达人内容人设/视觉风格</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="method-card">
+                <h3>📱 KFS打法</h3>
+                <div class="method-content">
+                    <p><strong>a2中老年奶粉 KFS打法</strong></p>
+                    <table class="method-table">
+                        <tr><th>维度</th><th>内容</th></tr>
+                        <tr><td>预算</td><td>300万</td></tr>
+                        <tr><td>配比</td><td>K:FS = 3:7</td></tr>
+                        <tr><td>核心打法</td><td>搜索霸屏 + CID转化 + 人群策略</td></tr>
+                        <tr><td>K内容</td><td>随手po(50-60%) + 强品(25-30%) + 隔代亲(15-20%)</td></tr>
+                        <tr><td>F信息流</td><td>核心人群(50%) + 增量人群(30%) + 机会人群(20%)</td></tr>
+                        <tr><td>S搜索</td><td>品牌词(20%) + 品类词(40%) + 礼赠词(30%) + 竞品词(10%)</td></tr>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+        <!-- 已提炼知识库 -->
+        <section class="content-section featured">
+            <h2>🔥 已提炼知识库</h2>
+            <div class="featured-card">
+                <div class="featured-badge">✅ 已完成</div>
+                <h3>🔥 去屑洗发水知识库</h3>
+                <div class="featured-content">
+                    <p><strong>品类</strong>：二硫化硒去屑洗发水</p>
+                    <p><strong>市场规模</strong>：YTD 2026.3，6.14亿，同比+48.5%</p>
+                    <div class="data-table">
+                        <table>
+                            <tr><th>品牌</th><th>份额</th><th>增长率</th><th>社媒声量</th></tr>
+                            <tr><td>康王</td><td>17.5%</td><td>+149.8%</td><td>第1位</td></tr>
+                            <tr class="highlight-row"><td><strong>赛逸</strong></td><td><strong>16.3%</strong></td><td><strong>+58.8%</strong></td><td>第12位</td></tr>
+                            <tr><td>白云山</td><td>15.9%</td><td>+79.2%</td><td>-</td></tr>
+                            <tr><td>质润</td><td>8.5%</td><td>+154.1%</td><td>第2位</td></tr>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 五大竞品营销动作 -->
+        <section class="content-section">
+            <h2>📊 五大竞品营销动作（2025-2026）</h2>
+
+            <div class="brand-card">
+                <div class="brand-header">
+                    <h3>🏥 康王</h3>
+                    <span class="brand-tag">华润三九</span>
+                </div>
+                <p class="brand-strategy">核心策略：代言人+国潮联名+职场场景+专业背书+O2O渠道</p>
+                <div class="timeline">
+                    <div class="timeline-item">
+                        <span class="timeline-date">2022-2025</span>
+                        <span class="timeline-event">唐宫夜宴联名 — "头等大事拜见康王"，5.2亿+扩散</span>
+                    </div>
+                    <div class="timeline-item">
+                        <span class="timeline-date">2024.12-2025.1</span>
+                        <span class="timeline-event">职场营销 — 联合美团+脉脉，新客+45%</span>
+                    </div>
+                    <div class="timeline-item">
+                        <span class="timeline-date">2025-2026</span>
+                        <span class="timeline-event">丁香医生合作 — 28天真人实测，97%有效</span>
+                    </div>
+                    <div class="timeline-item">
+                        <span class="timeline-date">2026.4.15</span>
+                        <span class="timeline-event">黄子弘凡代言 — 话题#凡事清爽快乐碰头#</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="brand-card">
+                <div class="brand-header">
+                    <h3>💊 薇姿绿标</h3>
+                    <span class="brand-tag">欧莱雅集团</span>
+                </div>
+                <p class="brand-strategy">核心策略：学术医学深耕+明星代言矩阵</p>
+                <div class="timeline">
+                    <div class="timeline-item">
+                        <span class="timeline-date">2025</span>
+                        <span class="timeline-event">CDA学术会议 — 发表26篇学术壁报</span>
+                    </div>
+                    <div class="timeline-item">
+                        <span class="timeline-date">2025-2026</span>
+                        <span class="timeline-event">小红书+抖音种草 — NSR 85%高于品类平均</span>
+                    </div>
+                    <div class="timeline-item">
+                        <span class="timeline-date">2026.5-6</span>
+                        <span class="timeline-event">张月心动大使 — 乘风2026翻红，48小时售罄</span>
+                    </div>
+                    <div class="timeline-item">
+                        <span class="timeline-date">2026.4.24</span>
+                        <span class="timeline-event">Vitinha全球大使 — PSG球员，450万粉丝</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="brand-card">
+                <div class="brand-header">
+                    <h3>🧬 质润</h3>
+                    <span class="brand-tag">知原药业</span>
+                </div>
+                <p class="brand-strategy">核心策略：药企基因+专利技术+资本背书</p>
+                <div class="timeline">
+                    <div class="timeline-item">
+                        <span class="timeline-date">2025.9.29</span>
+                        <span class="timeline-event">品牌焕新发布会 — 官宣"双冠王"</span>
+                    </div>
+                    <div class="timeline-item">
+                        <span class="timeline-date">2025.12</span>
+                        <span class="timeline-event">Pre-IPO融资3亿 — 欧莱雅关联基金跟投</span>
+                    </div>
+                    <div class="timeline-item">
+                        <span class="timeline-date">2025.12</span>
+                        <span class="timeline-event">地标大屏 — 杭州银泰in77</span>
+                    </div>
+                    <div class="timeline-item">
+                        <span class="timeline-date">持续</span>
+                        <span class="timeline-event">社媒声量 — 78万篇笔记，9.2亿播放</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="brand-card">
+                <div class="brand-header">
+                    <h3>🏎️ 清扬</h3>
+                    <span class="brand-tag">联合利华</span>
+                </div>
+                <p class="brand-strategy">核心策略：体育营销+F1跨界</p>
+                <div class="timeline">
+                    <div class="timeline-item">
+                        <span class="timeline-date">2025.8.25</span>
+                        <span class="timeline-event">王楚钦代言 — "钦力一击，无懈可击"</span>
+                    </div>
+                    <div class="timeline-item">
+                        <span class="timeline-date">2026.1.21</span>
+                        <span class="timeline-event">红牛F1合作 — 首个官方头发护理合作伙伴</span>
+                    </div>
+                    <div class="timeline-item">
+                        <span class="timeline-date">2026.3.13-17</span>
+                        <span class="timeline-event">F1上海快闪 — 北外滩沉浸式体验</span>
+                    </div>
+                    <div class="timeline-item">
+                        <span class="timeline-date">2026.6</span>
+                        <span class="timeline-event">限定礼盒 — "钦小扬"公仔周边</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="brand-card">
+                <div class="brand-header">
+                    <h3>🌊 海飞丝</h3>
+                    <span class="brand-tag">宝洁集团</span>
+                </div>
+                <p class="brand-strategy">核心策略：IP联名+悬念营销+顶流矩阵</p>
+                <div class="timeline">
+                    <div class="timeline-item">
+                        <span class="timeline-date">2025.5</span>
+                        <span class="timeline-event">Pingu联名 — "轻鹅易举"，IP联名标杆</span>
+                    </div>
+                    <div class="timeline-item">
+                        <span class="timeline-date">2025.8</span>
+                        <span class="timeline-event">刘德华悬念 — "退圈"营销，年度经典</span>
+                    </div>
+                    <div class="timeline-item">
+                        <span class="timeline-date">2025.12</span>
+                        <span class="timeline-event">超活态新品 — 胶态硫稳定技术</span>
+                    </div>
+                    <div class="timeline-item">
+                        <span class="timeline-date">2026.5</span>
+                        <span class="timeline-event">刘宇宁升级 — 唯一"品牌代言人"title</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="brand-card">
+                <div class="brand-header">
+                    <h3>⚔️ 三个魔发匠</h3>
+                    <span class="brand-tag">国货新锐</span>
+                </div>
+                <p class="brand-strategy">核心策略：体育营销+双亿投放+IP联名</p>
+                <div class="timeline">
+                    <div class="timeline-item">
+                        <span class="timeline-date">2025.3.1</span>
+                        <span class="timeline-event">10周年发布会 — 签约击剑队+亿级合作</span>
+                    </div>
+                    <div class="timeline-item">
+                        <span class="timeline-date">2025.3.1</span>
+                        <span class="timeline-event">麦玲玲联名 — "发量富翁"国潮</span>
+                    </div>
+                    <div class="timeline-item">
+                        <span class="timeline-date">2026.1.10</span>
+                        <span class="timeline-event">田亮代言 — 六城地标大屏</span>
+                    </div>
+                    <div class="timeline-item">
+                        <span class="timeline-date">2026.6-7</span>
+                        <span class="timeline-event">潦草小狗联名 — Z世代情感共鸣</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 底部 -->
+        <footer class="footer">
+            <p>📚 MGCC知识库 | 371份文件 | 12个品类 | 10种方案类型</p>
+            <p>更新时间：2026-07-08</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
